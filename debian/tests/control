@@ -1,0 +1,8 @@
+Tests:
+ upstream,
+Depends:
+ python3-pytest,
+ python3-all,
+ @,
+Restrictions:
+ allow-stderr,

@@ -1,0 +1,13 @@
+Description: Build with the PyO3 release packaged in Debian
+Author: smoe-bot <smoe-bot@users.noreply.github.com>
+Forwarded: not-needed
+Last-Update: 2026-08-14
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -16,5 +16,5 @@ crate-type = ["cdylib"]
+ 
+ [dependencies]
+-pyo3 = "0.26.0"
++pyo3 = "0.28"
+ crc = "3.3.0"
+ paste = "1.0.15"

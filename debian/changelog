@@ -1,0 +1,5 @@
+python-fastcrc (0.3.6-1) UNRELEASED; urgency=medium
+
+  * Initial release.
+
+ -- Steffen Moeller <moeller@debian.org>  Fri, 14 Aug 2026 18:08:00 +0200
